@@ -6,7 +6,7 @@ The Instagram carousel by [@suraj.dsgn](https://www.instagram.com/p/DhX1VtgAK48/
 
 | Resource | What it is useful for | Source |
 | --- | --- | --- |
-| OrbUI | Animated React UI for AI products, including chat, tool calls, voice, agent states, and generated media. Use it when the product needs AI-specific interaction patterns. | [OrbUI](https://orbui.com/docs) |
+| OrbUI | Animated React UI for AI products, including chat, tool calls, voice, agent states, and generated media. Use it when the product needs AI-specific interaction patterns. | [OrbUI](https://orbui.dev/) |
 | OriginKit | Animated website components and effects for React or Framer. Useful for expressive landing pages, portfolios, backgrounds, and interaction references. | [OriginKit](https://www.originkit.dev/) |
 | affectUI | React components, screens, blocks, and motion for AI agents and AI products, including run views, approvals, chat, and context. | [affectUI](https://www.affectui.com/) · [docs](https://www.affectui.com/docs/introduction) |
 | HorizonX | A broad UI and code library with kits, components, templates, shaders, and interactive visual assets. Check its current plan and license before using downloadable material. | [HorizonX](https://horizonx.so/) |
